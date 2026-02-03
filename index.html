@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My First Web Page</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+            color: #333;
+        }
+
+        header {
+            background-color: #ffffffcc;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            color: #6a1b9a;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            margin: 0 15px;
+            color: #444;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #6a1b9a;
+        }
+
+        .container {
+            padding: 40px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        .card h2 {
+            color: #6a1b9a;
+        }
+
+        button {
+            background-color: #6a1b9a;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #4a148c;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #ffffffcc;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to My Website 🌸</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>About This Page</h2>
+            <p>
+                This is a simple and beautiful web page created using HTML and CSS.
+                It is perfect for beginners to understand page structure, styling,
+                and layout.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Why Learn Web Development?</h2>
+            <ul>
+                <li>Build your own websites</li>
+                <li>Create projects for your resume</li>
+                <li>Understand how the internet works</li>
+            </ul>
+
+            <button onclick="alert('Keep learning and keep growing! 🚀')">
+                Click Me
+            </button>
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 | Designed with ❤️ by You
+    </footer>
+
+</body>
+</html>
